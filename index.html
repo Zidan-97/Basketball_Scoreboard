@@ -1,0 +1,31 @@
+<!doctype html>
+<html>
+<head>
+	<link rel="stylesheet" href="index.css">
+</head>
+
+<body>
+	<div class="container">
+		<div>
+			<h3 class="title">HOME</h3>
+			<h1 class="points" id="points-of-home"></h1>
+			<div class="btns">
+				<button class="btn" onclick="add1home()">+1</button>
+				<button class="btn" onclick="add2home()">+2</button>
+				<button class="btn" onclick="add3home()">+3</button>
+			</div>
+		</div>
+		<div>
+			<h3 class="title">GUEST</h3>
+			<h1 class="points" id="points-of-guest"></h1>
+			<div class="btns">
+				<button class="btn" onclick="add1guest()">+1</button>
+				<button class="btn" onclick="add2guest()">+2</button>
+				<button class="btn" onclick="add3guest()">+3</button>
+			</div>
+		</div>
+	</div>
+	<button id="reset" onclick="reset()">Reset</button>
+	<script src="index.js"></script>
+</body>
+</html>

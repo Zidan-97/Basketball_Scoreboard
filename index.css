@@ -1,0 +1,77 @@
+@font-face {
+	font-family: "digital-7";
+	src: url("fonts/digital-7.ttf");
+	font-weight: 300;
+	font-style: normal;
+}
+
+body {
+	margin: 0;
+	background: #162046;
+	color: #F7F7F7;
+	text-align: center;
+}
+
+.container {
+	display: flex;
+	justify-content: space-around;
+	margin-bottom: 100px;
+}
+
+.title {
+	font-family: "Arial";
+	font-weight: 800;
+	font-size: 3rem;
+	margin-bottom: 15px;
+	text-align: center;
+}
+
+.points {
+	color: #FF2D5F;
+	font-family: "digital-7";
+	font-weight: 300;
+	font-size: 9rem;
+	margin-top: 0;
+	margin-bottom: 45px;
+	background: black;
+	text-align: center;
+	border-radius: 8px;
+	width: 250px;
+}
+
+.btns {
+	text-align: center;
+}
+
+.btn {
+	background: #162046;
+	color: white;
+	font-family: "digital-7";
+	font-weight: 300;
+	font-size: 2rem;
+	height: 65px;
+	width: 70px;
+	margin-right: 5px;
+	margin-left: 5px;
+	border: 2px solid white;
+	border-radius: 5px;
+}
+
+.btn:active {
+	background: #0D132A;
+}
+
+#reset {
+	color: white;
+	background: #CC123F;
+	height: 75px;
+	width: 200px;
+	font-family: "digital-7";
+	font-weight: 300;
+	font-size: 4rem;
+	border: 2px solid white;
+}
+
+#reset:active {
+	background: #7A0B26;
+}
